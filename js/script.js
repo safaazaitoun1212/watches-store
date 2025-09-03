@@ -15,9 +15,9 @@ const products = [
 products.forEach(product => {
   container1.innerHTML += `
     <!-- كارت منتج -->
-    <div class="col-sm-6 col-md-4 col-lg-3">
-      <div class="card shadow-sm" style="height: 450px; width: 250px;">
-        <div style="height: 250px; overflow: hidden;">
+   <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center my-4">
+  <div class="card shadow-sm" style="height: 450px; width: 250px;">
+    <div style="height: 250px; overflow: hidden;">
           <img src="${product.img}" 
                class="card-img-top" 
                alt="${product.name}" 
