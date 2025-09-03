@@ -1,0 +1,88 @@
+* {
+  margin: 0;           /* يشيل أي مسافات افتراضية */
+  padding: 0;          /* يشيل أي حشوات افتراضية */
+  box-sizing: border-box; /* يخلي الـ width و height يشملوا الـ padding و الـ border */
+}
+
+
+body{
+height: 1500px;
+
+}
+
+
+ body {
+  font-family: 'Baloo 2', sans-serif;
+ }
+
+
+
+
+.mainnavbar{
+ background-color: rgb(210, 230, 247);
+  border-radius: 5px;
+}
+ .secondnavbar .d-flex {
+  display: flex;
+  align-items: center;   /* يخلي العناصر في نفس الخط */
+  gap: 10px;             /* المسافة بين العناصر */
+}
+
+.search-form .inpt-search{
+  width: 400px;
+}
+.search-form{
+  margin-left: 60px;
+}
+.buing-div{
+  text-align: center; display: flex;
+  justify-content: space-around;
+}
+.buing-div .heart-icon:hover{
+
+color: red;
+width: 70px;
+
+}
+      
+.buing-div .heart-div{
+background-color: black;
+width: 60px;
+margin: auto;
+}
+
+.buing-div .buy-btn{
+  width: 100px;
+}
+
+
+.card:hover {
+  transform: scale(1.01); /* زوم بسيط */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* ظل أكبر */
+  transition: all 0.4s linear;
+}
+.table-price th {
+  background-color: #434546 !important;
+  color: white !important;
+}
+
+
+.cart-img {
+  width: 200px;       /* العرض */
+  height: 200px;      /* الطول */
+  object-fit: cover;  /* يخلي الصورة تملأ المساحة من غير ما تتمدد غلط */
+  border-radius: 8px; /* اختياري - يخلي الحواف ناعمة */
+}
+
+
+
+/* الزرا الاحمر عشان يفضل احمر */
+
+.add-to-wishlist i {
+  color: #555; /* الافتراضي */
+  transition: color 0.3s ease;
+}
+
+.add-to-wishlist.active-heart i {
+  color: red; /* بعد الضغط */
+}
